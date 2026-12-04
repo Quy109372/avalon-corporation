@@ -12,7 +12,7 @@ public class AVCLine {
 
     private static final Random r = new Random();
 
-    public static Effect drawLine = new Effect(60, 10000f, e -> {
+    public static Effect drawLine = new Effect(300, 10000f, e -> {
 
         Draw.color(Color.white);
         Lines.stroke(5f);
