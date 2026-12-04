@@ -14,19 +14,26 @@ public class AVCLine {
     private static final Random r = new Random();
 
     public static Effect drawLine = new Effect(60, e -> {
-        float randWidth1 = r.nextFloat(Core.camera.width + 100);
-        float randHeight1 = r.nextFloat(Core.camera.height + 100);
-        float randWidth2 = r.nextFloat(Core.camera.width + 100);
-        float randHeight2 = r.nextFloat(Core.camera.height + 100);
+    float x1 = Core.camera.position.x - Core.camera.width / 2f
+         + r.nextFloat() * Core.camera.width;
+
+    float y1 = Core.camera.position.y - Core.camera.height / 2f
+        + r.nextFloat() * Core.camera.height;
+
+    float x2 = Core.camera.position.x - Core.camera.width / 2f
+        + r.nextFloat() * Core.camera.width;
+
+    float y2 = Core.camera.position.y - Core.camera.height / 2f
+        + r.nextFloat() * Core.camera.height;
         Log.info("pew");
         Lines.stroke(5f);
 
         for (int i = 0; i < 10; i++) {
             Lines.line(
-                randWidth1,
-                randHeight1,
-                randWidth2,
-                randHeight2
+                x1,
+                y1,
+                x2,
+                y2
           );
      }
 
